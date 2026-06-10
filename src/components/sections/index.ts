@@ -1,0 +1,11 @@
+export { LocationSection }       from "./LocationSection";
+export { CTASection }            from "./CTASection";
+export { HeroSection }           from "./HeroSection";
+export { FeaturedDishesSection } from "./FeaturedDishesSection";
+export { AboutPreviewSection }   from "./AboutPreviewSection";
+export { WhyChooseUsSection }    from "./WhyChooseUsSection";
+export { PopularMenuSection }    from "./PopularMenuSection";
+export { TestimonialsSection }   from "./TestimonialsSection";
+export { FAQSection }            from "./FAQSection";
+export { GalleryPreviewSection } from "./GalleryPreviewSection";
+export { NewsletterSection }     from "./NewsletterSection";
