@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍽️ Savoria Restaurant
 
-## Getting Started
+A modern, full-featured restaurant website built with **Next.js 16**, **TypeScript**, **Tailwind CSS v4**, and **GSAP animations**. Designed with a complete design system, dark/light theming, smooth scroll animations, and a fully validated reservation form.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- **6 Pages** — Home, About, Menu, Reservation, Gallery, Contact
+- **Dark / Light Theme** — powered by `next-themes`
+- **GSAP Animations** — scroll-triggered entrance animations and interactive hover effects
+- **Reservation Form** — React Hook Form + Zod schema validation
+- **Swiper.js Sliders** — responsive carousels for menu and gallery sections
+- **SEO Ready** — JSON-LD structured data, auto-generated sitemap, and `robots.ts`
+- **Reusable Design System** — consistent typography, color tokens, and component patterns
+- **Fully Responsive** — mobile-first layout with Tailwind CSS v4
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript 5 |
+| Styling | Tailwind CSS v4 |
+| Animation | GSAP 3 + ScrollTrigger |
+| Forms | React Hook Form + Zod |
+| Slider | Swiper.js |
+| Theming | next-themes |
+| Icons | Lucide React |
+| Utilities | clsx, tailwind-merge |
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── animations/        # GSAP animation configs
+├── app/               # Next.js App Router pages
+│   ├── about/
+│   ├── contact/
+│   ├── gallery/
+│   ├── menu/
+│   ├── reservation/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── sitemap.ts
+│   └── robots.ts
+├── components/        # Reusable UI components
+├── constants/         # Static data and config
+├── data/              # Page content / mock data
+├── hooks/             # Custom React hooks
+├── lib/               # Utility libraries
+├── providers/         # Context and theme providers
+├── schemas/           # Zod validation schemas
+├── services/          # API / data service layer
+├── types/             # TypeScript type definitions
+└── utils/             # Helper functions
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm / yarn / pnpm
+
+### Installation
+
+```bash
+git clone https://github.com/your-username/savoria-restaurant.git
+cd savoria-restaurant
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📄 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is for educational and portfolio purposes.
